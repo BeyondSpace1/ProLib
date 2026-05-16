@@ -12,7 +12,10 @@ class ProjectSeeder extends Seeder
      */
     public function run(): void
     {
+        $userId = \App\Models\User::first()->id;
+
         \App\Models\Project::create([
+            'user_id' => $userId,
             'title' => 'Expense Tracker Pro',
             'description' => 'A comprehensive expense tracking application with detailed analytics, budget management, and multi-currency support. Features include automated expense categorization and monthly reports.',
             'student_name' => 'Rahul Sharma',
@@ -24,6 +27,7 @@ class ProjectSeeder extends Seeder
         ]);
 
         \App\Models\Project::create([
+            'user_id' => $userId,
             'title' => 'SubTrackr',
             'description' => 'A subscription management platform that helps users keep track of their recurring payments. It provides notifications before renewals and helps identify unused subscriptions.',
             'student_name' => 'Priya Patel',
@@ -35,6 +39,7 @@ class ProjectSeeder extends Seeder
         ]);
 
         \App\Models\Project::create([
+            'user_id' => $userId,
             'title' => 'AI Art Studio',
             'description' => 'A creative platform utilizing Stable Diffusion to generate unique artwork from text prompts. Includes a gallery for users to showcase their AI-generated masterpieces.',
             'student_name' => 'Amit Kumar',
@@ -46,6 +51,7 @@ class ProjectSeeder extends Seeder
         ]);
 
         \App\Models\Project::create([
+            'user_id' => $userId,
             'title' => 'SmartHome Connect',
             'description' => 'An IoT dashboard for monitoring and controlling smart home devices. Supports temperature sensors, smart lighting, and security cameras with real-time updates.',
             'student_name' => 'Sneha Gupta',

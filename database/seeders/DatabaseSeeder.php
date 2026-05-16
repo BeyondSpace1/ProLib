@@ -15,7 +15,11 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // User::factory(10)->create();
+        $user = \App\Models\User::factory()->create([
+            'name' => 'Student Developer',
+            'email' => 'student@prolib.test',
+            'password' => \Illuminate\Support\Facades\Hash::make('password'),
+        ]);
 
         $this->call([
             ProjectSeeder::class,
